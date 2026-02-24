@@ -1,0 +1,29 @@
+{
+  "name": "project-zenith",
+  "version": "1.0.0",
+  "description": "ZENITH: The Blogger Core — Full Stack Blogging Platform",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "blog",
+    "fullstack",
+    "zenith",
+    "portfolio"
+  ],
+  "author": "Akhil Kandrakoti",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "mongodb": "^6.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
